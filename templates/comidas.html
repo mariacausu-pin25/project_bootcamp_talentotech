@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketcat Comidas</title>
+  <link rel="stylesheet" href="../static/css/estilos.css">
+  <link rel="icon" href="../static/fotos/Icono.png">
+</head>
+
+<body>
+
+  <header class="header">
+    <section class="header-container">
+
+      <!-- LOGO -->
+      <div class="header-logo">
+        <img src="../static/fotos/Icono.png" alt="icono">
+        <span>Market CAT</span>
+      </div>
+
+      <!-- BUSCADOR -->
+      <div class="header-busqueda">
+        <input type="text" placeholder="Buscar productos, arena, comida...">
+      </div>
+
+      <!-- CARRITO -->
+      <div class="header-carrito">
+        <a href="#">
+          <img src="../static/fotos/carrito.jpg" alt="carrito">
+          Tu carrito
+        </a>
+      </div>
+
+      <!-- USUARIO -->
+      <div class="header-usuario">
+        <a href="#">
+          <img src="../static/fotos/usuario.png" alt="usuario">
+          Ingresar / Registrarse
+        </a>
+      </div>
+
+    </section>
+  </header>
+
+  <main class="categoria-main">
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <a href="index.html">Inicio</a> &nbsp;/&nbsp; <strong>Comida</strong>
+    </div>
+
+    <div class="categoria-wrapper">
+
+      <!-- FILTROS -->
+      <aside class="filtros">
+        <h2>Filtros</h2>
+
+        <label for="filtroMarca">Marca</label>
+        <select id="filtroMarca">
+          <option value="todos">Todas</option>
+          <option value="Marca 1">Marca 1</option>
+          <option value="Marca 2">Marca 2</option>
+          <option value="Marca 3">Marca 3</option>
+          <option value="Marca 4">Marca 4</option>
+        </select>
+
+        <label for="ordenar" style="margin-top:12px;display:block;">Ordenar por</label>
+        <select id="ordenar">
+          <option value="relevancia">Relevancia</option>
+          <option value="precioAsc">Precio: menor a mayor</option>
+          <option value="precioDesc">Precio: mayor a menor</option>
+        </select>
+
+      </aside>
+
+      <!-- PRODUCTOS -->
+      <section id="contenedor-productos" class="productos-grid">
+        <p style="color:#666;">Cargando productos...</p>
+      </section>
+
+    </div>
+  </main>
+
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- SECCIÓN 1: Información -->
+      <div class="footer-col">
+        <h3>Market CAT</h3>
+        <p>Tienda dedicada al bienestar felino.</p>
+        <p>Productos, adopción, comunidad y más.</p>
+      </div>
+
+      <!-- SECCIÓN 2: Enlaces -->
+      <div class="footer-col">
+        <h4>Enlaces útiles</h4>
+        <ul>
+          <li><a href="#">Sobre nosotros</a></li>
+          <li><a href="#">Adopta</a></li>
+          <li><a href="#">Nuestros socios</a></li>
+          <li><a href="#">PQR</a></li>
+          <li><a href="#">Ayuda</a></li>
+          <li><a href="#">Términos y condiciones</a></li>
+        </ul>
+      </div>
+
+      <!-- SECCIÓN 3: Contacto -->
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p>Email: contacto@marketcat.com</p>
+        <p>Tel: +57 320 000 0000</p>
+      </div>
+
+      <!-- SECCIÓN 4: Redes -->
+      <div class="footer-col">
+        <h4>Redes sociales</h4>
+        <div class="social-links">
+          <a href="#">🐾 Instagram</a>
+          <a href="#">🐾 Facebook</a>
+          <a href="#">🐾 TikTok</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2025 Market CAT — Todos los derechos reservados.
+    </div>
+  </footer>
+  <script src="../static/js/productos.js"></script>
+
+</body>
+
+</html>
